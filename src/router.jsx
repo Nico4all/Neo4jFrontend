@@ -4,6 +4,7 @@ import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import Paises from "./pages/Paises";
 import Ciudades from './pages/Ciudades';
+import Categorias from './pages/Categorias';
 
 function ModuloPendiente({ titulo }) {
   return (
@@ -44,7 +45,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "categorias",
-        element: <ModuloPendiente titulo="Categorías" />,
+        element: <Categorias />,
       },
       {
         path: "personas",
