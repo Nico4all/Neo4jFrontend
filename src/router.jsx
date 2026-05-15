@@ -8,6 +8,7 @@ import Categorias from "./pages/Categorias";
 import Personas from "./pages/Personas";
 import Sitios from "./pages/Sitios";
 import Platos from "./pages/Platos";
+import Usuarios from "./pages/Usuarios";
 
 function ModuloPendiente({ titulo }) {
   return (
@@ -64,7 +65,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "usuarios",
-        element: <ModuloPendiente titulo="Usuarios" />,
+        element: <Usuarios />,
       },
       {
         path: "visitas",
