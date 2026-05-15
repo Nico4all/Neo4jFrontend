@@ -3,6 +3,7 @@ import { createBrowserRouter } from "react-router-dom";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import Paises from "./pages/Paises";
+import Ciudades from './pages/Ciudades';
 
 function ModuloPendiente({ titulo }) {
   return (
@@ -39,7 +40,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "ciudades",
-        element: <ModuloPendiente titulo="Ciudades" />,
+        element: <Ciudades />,
       },
       {
         path: "categorias",

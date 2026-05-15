@@ -7,7 +7,8 @@ function FormInput({
   placeholder = '',
   required = false,
   options = [],
-  textarea = false
+  textarea = false,
+  disabled = false
 }) {
   return (
     <div className="form-group">
@@ -24,6 +25,7 @@ function FormInput({
           onChange={onChange}
           placeholder={placeholder}
           required={required}
+          disabled={disabled}
         />
       ) : options.length > 0 ? (
         <select
@@ -32,6 +34,7 @@ function FormInput({
           value={value}
           onChange={onChange}
           required={required}
+          disabled={disabled}
         >
           <option value="">Seleccione una opción</option>
           {options.map((option) => {
@@ -57,6 +60,7 @@ function FormInput({
           onChange={onChange}
           placeholder={placeholder}
           required={required}
+          disabled={disabled}
         />
       )}
     </div>
