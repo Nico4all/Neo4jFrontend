@@ -1,7 +1,8 @@
-import { createBrowserRouter } from 'react-router-dom';
+import { createBrowserRouter } from "react-router-dom";
 
-import Layout from './components/Layout';
-import Home from './pages/Home';
+import Layout from "./components/Layout";
+import Home from "./pages/Home";
+import Paises from "./pages/Paises";
 
 function ModuloPendiente({ titulo }) {
   return (
@@ -25,49 +26,49 @@ function ModuloPendiente({ titulo }) {
 
 export const router = createBrowserRouter([
   {
-    path: '/',
+    path: "/",
     element: <Layout />,
     children: [
       {
         index: true,
-        element: <Home />
+        element: <Home />,
       },
       {
-        path: 'paises',
-        element: <ModuloPendiente titulo="Países" />
+        path: "paises",
+        element: <Paises />,
       },
       {
-        path: 'ciudades',
-        element: <ModuloPendiente titulo="Ciudades" />
+        path: "ciudades",
+        element: <ModuloPendiente titulo="Ciudades" />,
       },
       {
-        path: 'categorias',
-        element: <ModuloPendiente titulo="Categorías" />
+        path: "categorias",
+        element: <ModuloPendiente titulo="Categorías" />,
       },
       {
-        path: 'personas',
-        element: <ModuloPendiente titulo="Personas famosas" />
+        path: "personas",
+        element: <ModuloPendiente titulo="Personas famosas" />,
       },
       {
-        path: 'sitios',
-        element: <ModuloPendiente titulo="Sitios" />
+        path: "sitios",
+        element: <ModuloPendiente titulo="Sitios" />,
       },
       {
-        path: 'platos',
-        element: <ModuloPendiente titulo="Platos" />
+        path: "platos",
+        element: <ModuloPendiente titulo="Platos" />,
       },
       {
-        path: 'usuarios',
-        element: <ModuloPendiente titulo="Usuarios" />
+        path: "usuarios",
+        element: <ModuloPendiente titulo="Usuarios" />,
       },
       {
-        path: 'visitas',
-        element: <ModuloPendiente titulo="Visitas" />
+        path: "visitas",
+        element: <ModuloPendiente titulo="Visitas" />,
       },
       {
-        path: 'consumos',
-        element: <ModuloPendiente titulo="Consumos" />
-      }
-    ]
-  }
+        path: "consumos",
+        element: <ModuloPendiente titulo="Consumos" />,
+      },
+    ],
+  },
 ]);
