@@ -1,0 +1,73 @@
+import { createBrowserRouter } from 'react-router-dom';
+
+import Layout from './components/Layout';
+import Home from './pages/Home';
+
+function ModuloPendiente({ titulo }) {
+  return (
+    <section className="page">
+      <div className="page-header">
+        <div>
+          <p className="eyebrow">Módulo pendiente</p>
+          <h1>{titulo}</h1>
+        </div>
+      </div>
+
+      <div className="card">
+        <p>
+          Este módulo todavía no tiene CRUD en el frontend. Se construirá en el
+          orden definido para consumir la API de Express.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+export const router = createBrowserRouter([
+  {
+    path: '/',
+    element: <Layout />,
+    children: [
+      {
+        index: true,
+        element: <Home />
+      },
+      {
+        path: 'paises',
+        element: <ModuloPendiente titulo="Países" />
+      },
+      {
+        path: 'ciudades',
+        element: <ModuloPendiente titulo="Ciudades" />
+      },
+      {
+        path: 'categorias',
+        element: <ModuloPendiente titulo="Categorías" />
+      },
+      {
+        path: 'personas',
+        element: <ModuloPendiente titulo="Personas famosas" />
+      },
+      {
+        path: 'sitios',
+        element: <ModuloPendiente titulo="Sitios" />
+      },
+      {
+        path: 'platos',
+        element: <ModuloPendiente titulo="Platos" />
+      },
+      {
+        path: 'usuarios',
+        element: <ModuloPendiente titulo="Usuarios" />
+      },
+      {
+        path: 'visitas',
+        element: <ModuloPendiente titulo="Visitas" />
+      },
+      {
+        path: 'consumos',
+        element: <ModuloPendiente titulo="Consumos" />
+      }
+    ]
+  }
+]);
