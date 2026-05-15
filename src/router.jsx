@@ -10,6 +10,7 @@ import Sitios from "./pages/Sitios";
 import Platos from "./pages/Platos";
 import Usuarios from "./pages/Usuarios";
 import Visitas from "./pages/Visitas";
+import Consumos from "./pages/Consumos";
 
 function ModuloPendiente({ titulo }) {
   return (
@@ -74,7 +75,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "consumos",
-        element: <ModuloPendiente titulo="Consumos" />,
+        element: <Consumos />,
       },
     ],
   },
